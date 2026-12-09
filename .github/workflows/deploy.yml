@@ -27,8 +27,9 @@ jobs:
 
       - name: Instalar dependencias y compilar
         run: |
-          npm install
-          npm run build
+       npm install --legacy-peer-deps
+       npm run build
+
 
       - name: Configurar Pages
         uses: actions/configure-pages@v4
